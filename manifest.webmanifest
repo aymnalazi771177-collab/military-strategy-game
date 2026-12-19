@@ -1,0 +1,15 @@
+{
+  "id":"./",
+  "name":"حرب الحروب",
+  "short_name":"حرب الحروب",
+  "description":"لعبة استراتيجية عربية — عودة الجنرال تظهر في الشعار فقط",
+  "lang":"ar",
+  "dir":"rtl",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "orientation":"portrait",
+  "background_color":"#080a0c",
+  "theme_color":"#090b0d",
+  "icons":[{"src":"./assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
