@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 908">
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#171817"/><stop offset=".55" stop-color="#292019"/><stop offset="1" stop-color="#070808"/></linearGradient>
+ <radialGradient id="fire"><stop stop-color="#ffd98a" stop-opacity=".95"/><stop offset=".3" stop-color="#c85c1e" stop-opacity=".55"/><stop offset="1" stop-color="#54200e" stop-opacity="0"/></radialGradient>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff0b5"/><stop offset=".45" stop-color="#d9a84e"/><stop offset="1" stop-color="#70451a"/></linearGradient>
+ <linearGradient id="coat" x2="1" y2="1"><stop stop-color="#46402c"/><stop offset=".55" stop-color="#171a17"/><stop offset="1" stop-color="#080909"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<rect width="430" height="908" fill="url(#bg)"/>
+<circle cx="85" cy="360" r="170" fill="url(#fire)"/><circle cx="345" cy="530" r="190" fill="url(#fire)"/>
+<path d="M0 570 L58 520 90 548 132 490 174 550 218 500 260 555 312 486 360 540 430 485V908H0Z" fill="#0b0c0b"/>
+<g fill="#20211d" stroke="#8d6a36" stroke-opacity=".45" stroke-width="3">
+ <path d="M0 620h125l-15 28H0zM292 642h138v24H292z"/>
+ <path d="M12 645h160l-25 16H0zM250 676h180v18H250z"/>
+</g>
+<g transform="translate(0 15)">
+ <path d="M73 625Q95 470 165 410L214 382 278 407Q346 475 365 640Z" fill="url(#coat)" stroke="#8b7042" stroke-width="4"/>
+ <path d="M151 428L214 475 282 427 307 620H126Z" fill="#24251f" stroke="#a17b3e" stroke-width="3"/>
+ <path d="M178 440L214 484 249 440 239 575H190Z" fill="#0b0c0b" stroke="#b08b4c" stroke-width="2"/>
+ <path d="M174 378Q160 325 178 270Q193 225 240 233Q284 242 286 298L273 382 245 419 194 415Z" fill="#b17d56" stroke="#241b15" stroke-width="5"/>
+ <path d="M174 304Q168 235 222 216Q283 213 293 280L281 297 264 274 245 287 222 270 197 300Z" fill="#171814" stroke="#d0a34e" stroke-width="5"/>
+ <path d="M169 255Q206 205 270 228L299 264 285 276 264 260 243 273 218 254 192 280Z" fill="#182019" stroke="url(#gold)" stroke-width="7"/>
+ <path d="M211 226L224 201 239 227M256 229L272 209 279 240" fill="none" stroke="#e8c36e" stroke-width="6"/>
+ <path d="M205 309q12 -8 23 0M249 309q12 -8 22 0" fill="none" stroke="#17120f" stroke-width="5"/>
+ <path d="M220 330q17 12 32 0M231 310l-5 24 14 2" fill="none" stroke="#3b2018" stroke-width="4"/>
+ <path d="M196 351Q226 365 266 347L271 385Q233 412 190 385Z" fill="#20241d" stroke="#b28a47" stroke-width="3"/>
+ <path d="M209 363h38l-6 19h-26Z" fill="#a62e20" stroke="#e3b95e" stroke-width="3"/>
+ <path d="M222 363l6 13 7-13" fill="none" stroke="#f2d17c" stroke-width="3"/>
+ <path d="M155 451L105 503 70 587 106 605 177 507M276 450L332 506 365 589 329 606 258 507" fill="url(#coat)" stroke="#9b783f" stroke-width="5"/>
+ <path d="M87 566l-29 10 15 27 34-9M348 565l29 10-15 27-34-9" fill="#20231d" stroke="#b18b4b" stroke-width="4"/>
+</g>
+<g transform="translate(0 0)" opacity=".88">
+ <path d="M0 740h430v168H0z" fill="#090a09"/>
+ <path d="M0 780l430-60M0 850l430-60" stroke="#9d6b2d" stroke-opacity=".24" stroke-width="2"/>
+ <g fill="#131614" stroke="#6e5937" stroke-width="3">
+ <path d="M20 700h145l20 28H0zM40 682h98v22H40z"/>
+ <path d="M260 714h160l-10 26H250zM294 692h90v23h-90z"/>
+ </g>
+ <path d="M80 685l-30-32h105l22 32M305 680l-22-30h96l22 30" fill="#25261e" stroke="#947044" stroke-width="3"/>
+</g>
+<path d="M35 90H395M35 90v26M395 90v26" stroke="#d7b568" stroke-opacity=".45" stroke-width="2"/>
+<text x="215" y="125" text-anchor="middle" fill="#d9c18b" font-family="Tahoma,Arial" font-size="15" letter-spacing="5">COMMANDER RETURNS</text>
+<rect x="20" y="695" width="390" height="104" rx="8" fill="#080908" fill-opacity=".82" stroke="url(#gold)" stroke-width="3"/>
+<text x="215" y="758" text-anchor="middle" fill="url(#gold)" stroke="#2a1609" stroke-width="1" paint-order="stroke" font-family="Tahoma,Arial" font-weight="bold" font-size="49">حرب الحروب</text>
+<path d="M55 815H375L350 853H80Z" fill="#681a17" stroke="#d3a653" stroke-width="3"/>
+<text x="215" y="842" text-anchor="middle" fill="#fff0c5" font-family="Tahoma,Arial" font-size="27" font-weight="bold">عودة الجنرال</text>
+</svg>
